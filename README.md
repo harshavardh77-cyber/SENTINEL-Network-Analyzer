@@ -49,4 +49,8 @@ The anomaly detection module uses predefined thresholds and simple heuristics. I
 This project was developed for learning and experimenting with network analysis. Use it only on networks you own or have permission to monitor.
 ## Author
 Harsha Vardhan Reddy Kallu
+
 Cybersecurity Student | Python | Network Security
+## Application Preview
+
+![SENTINEL Dashboard](Screenshot%202026-12-30%20204321.png)
